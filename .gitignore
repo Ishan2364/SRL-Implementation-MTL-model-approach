@@ -1,0 +1,6 @@
+*.pt
+*.zip
+*.bin
+*.pth
+.DS_Store
+__pycache__/
