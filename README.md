@@ -15,7 +15,7 @@ A comprehensive comparison is conducted across five architectures — from tradi
 | **Author** | Ishan Srivastava |
 | **Program** | B.Tech Data Science & Artificial Intelligence, Year 3 |
 | **Institution** | Indian Institute of Information Technology (IIIT) Dharwad |
-| **Supervisor** | Prof. Anil Kumar Singh |
+| **Supervisor** | Prof. Krishnendu Ghosh |
 
 ---
 
